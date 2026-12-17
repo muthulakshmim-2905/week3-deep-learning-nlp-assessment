@@ -1,0 +1,29 @@
+TASK 1: NEURAL NETWORK FUNDAMENTALS
+
+OBJECTIVE To implement a neural network from scratch using NumPy and understand neural network fundamentals.
+
+NETWORK ARCHITECTURE Input Layer: 2 Neurons Hidden Layer: 4 Neurons Output Layer: 1 Neuron
+
+Dataset: XOR Dataset
+
+ACTIVATION FUNCTIONS
+ReLU
+Sigmoid
+Softmax
+LOSS FUNCTIONS
+Mean Squared Error (MSE)
+Binary Cross Entropy
+Categorical Cross Entropy
+BACKPROPAGATION Implemented manual gradient calculations using NumPy.
+
+PYTORCH AUTOGRAD Used PyTorch tensors with requires_grad=True. Used loss.backward() to calculate gradients automatically.
+
+LEARNING RATE COMPARISON Learning Rate 0.01: Final Loss approximately 0.1431 Learning Rate 0.5: Final Loss approximately 0.00019 Learning Rate 5: Final Loss approximately 0.6931
+
+Learning Rate 0.5 achieved the lowest final loss in this experiment.
+
+LOSS CURVE VISUALIZATION Generated XOR Neural Network Loss Comparison graph. Output File: task1_loss_curve.png
+
+REGULARIZATION CONCEPTS Dropout: Helps prevent overfitting. Batch Normalization: Stabilizes training. Early Stopping: Stops training when validation performance stops improving.
+
+CONCLUSION Successfully implemented neural network fundamentals, manual backpropagation, PyTorch Autograd, learning rate comparison and loss curve visualization.

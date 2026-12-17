@@ -1,39 +1,108 @@
-ticket_id,text,category
-1,Unable to access my bank statement,Billing
-2,Payment deducted twice,Billing
-3,Refund not received,Billing
-4,Invoice amount is incorrect,Billing
-5,Extra charges on my bill,Billing
-6,Payment failed but amount deducted,Billing
-7,Need clarification on monthly charges,Billing
-8,Incorrect billing information,Billing
-9,Subscription payment issue,Billing
-10,Request for payment receipt,Billing
-11,Cannot login to my account,Technical
-12,Application keeps crashing,Technical
-13,Website is not loading,Technical
-14,Password reset link not working,Technical
-15,Unable to upload documents,Technical
-16,Mobile app showing error,Technical
-17,Server connection problem,Technical
-18,Login page not responding,Technical
-19,Software installation issue,Technical
-20,Network connectivity problem,Technical
-21,Account is locked,Account
-22,Need to update my email address,Account
-23,Unable to change phone number,Account
-24,Request to close my account,Account
-25,Profile information is incorrect,Account
-26,Account verification pending,Account
-27,Need to update personal details,Account
-28,Account activation issue,Account
-29,How to change my username,Account
-30,My account access is restricted,Account
-36,Account password reset request,Technical
-37,Refund not received,Billing
-38,Invoice amount is incorrect,Billing
-39,CANNOT LOGIN TO MY ACCOUNT,Technical
-40,application keeps crashing,Technical
-41,Need to update my email address,Account
-42,Extra charges on my bill,Billing
-46,Customer profile update request,Account
+ticket_id,text,category,priority
+1,unable to access my bank statement,Billing,Low
+2,payment deducted twice,Billing,Medium
+3,refund not received,Billing,Low
+4,invoice amount is incorrect,Billing,Medium
+5,extra charges on my bill,Billing,Low
+6,payment failed but amount deducted,Billing,Medium
+7,need clarification on monthly charges,Billing,Low
+8,incorrect billing information,Billing,Medium
+9,subscription payment issue,Billing,Low
+10,request for payment receipt,Billing,Low
+11,cannot login to my account,Technical,Low
+12,application keeps crashing,Technical,Low
+13,website is not loading,Technical,Low
+14,password reset link not working,Technical,Low
+15,unable to upload documents,Technical,Low
+16,mobile app showing error,Technical,Medium
+17,server connection problem,Technical,Low
+18,login page not responding,Technical,Low
+19,software installation issue,Technical,Low
+20,network connectivity problem,Technical,Low
+21,account is locked,Account,Low
+22,need to update my email address,Account,Low
+23,unable to change phone number,Account,Low
+24,request to close my account,Account,Low
+25,profile information is incorrect,Account,Medium
+26,account verification pending,Account,Low
+27,need to update personal details,Account,Low
+28,account activation issue,Account,Low
+29,how to change my username,Account,Low
+30,my account access is restricted,Account,Low
+36,account password reset request,Technical,Low
+46,customer profile update request,Account,Low
+NEW_1,urgent attention required: incorrect amount charged on my bill. reference number 1,Billing,High
+NEW_1,urgent attention required: refund has not been received. reference number 1,Billing,High
+NEW_1,urgent attention required: extra charges added to invoice. reference number 1,Billing,High
+NEW_1,urgent attention required: unable to access billing statement. reference number 1,Billing,High
+NEW_1,urgent attention required: payment deducted twice. reference number 1,Billing,High
+NEW_1,please resolve this issue: incorrect amount charged on my bill. reference number 1,Billing,Medium
+NEW_1,please resolve this issue: refund has not been received. reference number 1,Billing,Medium
+NEW_1,please resolve this issue: extra charges added to invoice. reference number 1,Billing,Medium
+NEW_1,please resolve this issue: unable to access billing statement. reference number 1,Billing,Medium
+NEW_1,please resolve this issue: payment deducted twice. reference number 1,Billing,Medium
+NEW_1,request for normal assistance: incorrect amount charged on my bill. reference number 1,Billing,Low
+NEW_1,request for normal assistance: refund has not been received. reference number 1,Billing,Low
+NEW_1,request for normal assistance: extra charges added to invoice. reference number 1,Billing,Low
+NEW_1,request for normal assistance: unable to access billing statement. reference number 1,Billing,Low
+NEW_1,request for normal assistance: payment deducted twice. reference number 1,Billing,Low
+NEW_1,urgent attention required: application is not opening. reference number 1,Technical,High
+NEW_1,urgent attention required: website shows an error. reference number 1,Technical,High
+NEW_1,urgent attention required: unable to login. reference number 1,Technical,High
+NEW_1,urgent attention required: mobile application keeps crashing. reference number 1,Technical,High
+NEW_1,urgent attention required: page is loading very slowly. reference number 1,Technical,High
+NEW_1,please resolve this issue: application is not opening. reference number 1,Technical,Medium
+NEW_1,please resolve this issue: website shows an error. reference number 1,Technical,Medium
+NEW_1,please resolve this issue: unable to login. reference number 1,Technical,Medium
+NEW_1,please resolve this issue: mobile application keeps crashing. reference number 1,Technical,Medium
+NEW_1,please resolve this issue: page is loading very slowly. reference number 1,Technical,Medium
+NEW_1,request for normal assistance: application is not opening. reference number 1,Technical,Low
+NEW_1,request for normal assistance: website shows an error. reference number 1,Technical,Low
+NEW_1,request for normal assistance: unable to login. reference number 1,Technical,Low
+NEW_1,request for normal assistance: mobile application keeps crashing. reference number 1,Technical,Low
+NEW_1,request for normal assistance: page is loading very slowly. reference number 1,Technical,Low
+NEW_1,urgent attention required: unable to update my profile. reference number 1,Account,High
+NEW_1,urgent attention required: please help reset my password. reference number 1,Account,High
+NEW_1,urgent attention required: account has been locked. reference number 1,Account,High
+NEW_1,urgent attention required: unable to verify my account. reference number 1,Account,High
+NEW_1,urgent attention required: my account details are incorrect. reference number 1,Account,High
+NEW_1,please resolve this issue: unable to update my profile. reference number 1,Account,Medium
+NEW_1,please resolve this issue: please help reset my password. reference number 1,Account,Medium
+NEW_1,please resolve this issue: account has been locked. reference number 1,Account,Medium
+NEW_1,please resolve this issue: unable to verify my account. reference number 1,Account,Medium
+NEW_1,please resolve this issue: my account details are incorrect. reference number 1,Account,Medium
+NEW_1,request for normal assistance: unable to update my profile. reference number 1,Account,Low
+NEW_1,request for normal assistance: please help reset my password. reference number 1,Account,Low
+NEW_1,request for normal assistance: account has been locked. reference number 1,Account,Low
+NEW_1,request for normal assistance: unable to verify my account. reference number 1,Account,Low
+NEW_1,request for normal assistance: my account details are incorrect. reference number 1,Account,Low
+NEW_1,urgent attention required: payment transaction failed. reference number 1,Payment,High
+NEW_1,urgent attention required: money deducted but order not confirmed. reference number 1,Payment,High
+NEW_1,urgent attention required: payment is still pending. reference number 1,Payment,High
+NEW_1,urgent attention required: unable to complete online payment. reference number 1,Payment,High
+NEW_1,urgent attention required: transaction failed but amount deducted. reference number 1,Payment,High
+NEW_1,please resolve this issue: payment transaction failed. reference number 1,Payment,Medium
+NEW_1,please resolve this issue: money deducted but order not confirmed. reference number 1,Payment,Medium
+NEW_1,please resolve this issue: payment is still pending. reference number 1,Payment,Medium
+NEW_1,please resolve this issue: unable to complete online payment. reference number 1,Payment,Medium
+NEW_1,please resolve this issue: transaction failed but amount deducted. reference number 1,Payment,Medium
+NEW_1,request for normal assistance: payment transaction failed. reference number 1,Payment,Low
+NEW_1,request for normal assistance: money deducted but order not confirmed. reference number 1,Payment,Low
+NEW_1,request for normal assistance: payment is still pending. reference number 1,Payment,Low
+NEW_1,request for normal assistance: unable to complete online payment. reference number 1,Payment,Low
+NEW_1,request for normal assistance: transaction failed but amount deducted. reference number 1,Payment,Low
+NEW_1,urgent attention required: my order has not been delivered. reference number 1,Delivery,High
+NEW_1,urgent attention required: delivery is delayed. reference number 1,Delivery,High
+NEW_1,urgent attention required: wrong product received. reference number 1,Delivery,High
+NEW_1,urgent attention required: package arrived damaged. reference number 1,Delivery,High
+NEW_1,urgent attention required: unable to track my order. reference number 1,Delivery,High
+NEW_1,please resolve this issue: my order has not been delivered. reference number 1,Delivery,Medium
+NEW_1,please resolve this issue: delivery is delayed. reference number 1,Delivery,Medium
+NEW_1,please resolve this issue: wrong product received. reference number 1,Delivery,Medium
+NEW_1,please resolve this issue: package arrived damaged. reference number 1,Delivery,Medium
+NEW_1,please resolve this issue: unable to track my order. reference number 1,Delivery,Medium
+NEW_1,request for normal assistance: my order has not been delivered. reference number 1,Delivery,Low
+NEW_1,request for normal assistance: delivery is delayed. reference number 1,Delivery,Low
+NEW_1,request for normal assistance: wrong product received. reference number 1,Delivery,Low
+NEW_1,request for normal assistance: package arrived damaged. reference number 1,Delivery,Low
+NEW_1,request for normal assistance: unable to track my order. reference number 1,Delivery,Low

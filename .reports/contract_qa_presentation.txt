@@ -1,0 +1,45 @@
+Contract Q&A System – Presentation
+Good morning everyone.
+
+Today, I am presenting an AI-powered Contract Question Answering System.
+
+1. Problem
+The company has 60-page contracts. Manually searching these documents takes time and effort.
+
+2. Recommended Solution
+I recommend using Retrieval-Augmented Generation, also known as RAG.
+
+The system extracts text from PDF documents, divides it into smaller chunks, generates embeddings, and stores them in a vector database.
+
+When a user asks a question, semantic search retrieves relevant contract sections. An LLM generates an answer based on the retrieved information.
+
+3. Data Requirements
+The system requires contract PDFs, extracted text, page numbers, document chunks, embeddings, and sample questions with verified answers.
+
+4. Evaluation
+Our target is 90% answer accuracy and 85% retrieval precision.
+
+Every answer should include page references for verification.
+
+5. Time and Trade-offs
+The estimated development time is 24 hours.
+
+The main advantages are faster searching, accurate retrieval, and easier document access.
+
+However, API costs, incorrect answers, and data security must be considered.
+
+6. Conclusion
+RAG is a suitable solution because it combines semantic search with LLM capabilities.
+
+Human legal professionals must review important answers before making legal decisions.
+
+7. Why Not Just Ask ChatGPT?
+ChatGPT can answer general questions, but our RAG-based system retrieves information directly from company contracts.
+
+It provides relevant answers with page references, supports controlled document access, and improves traceability.
+
+It also helps reduce unsupported answers by grounding responses in the contract content.
+
+Therefore, a RAG-based solution is more suitable for company-specific contract question answering.
+
+Thank you.

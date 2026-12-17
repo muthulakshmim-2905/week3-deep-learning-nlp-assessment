@@ -1,0 +1,31 @@
+TASK 3: CLASSICAL NLP BASELINE AND EMBEDDINGS
+
+DATASET PREPARATION
+Created a labelled text dataset containing customer feedback.
+Cleaned the text by converting to lowercase.
+Removed punctuation and unnecessary characters.
+Performed text tokenization.
+Prepared sentiment/category labels.
+TF-IDF BASELINE
+Used TfidfVectorizer for text feature extraction.
+Trained LogisticRegression classifier.
+Evaluated model using accuracy and macro F1-score.
+Generated confusion matrix.
+IMPORTANT WORDS
+Identified the top 10 important words for each class.
+Used model coefficients to identify important features.
+WORD EMBEDDINGS
+Loaded GloVe word vectors.
+Calculated cosine similarity between words.
+Identified the 5 nearest words for selected words.
+WORD ANALOGY
+Tested the analogy: king - man + woman = queen
+SENTENCE EMBEDDINGS
+Created sentence vectors by averaging word embeddings.
+Trained a classifier using sentence embeddings.
+Compared embedding-based accuracy with TF-IDF.
+MODEL COMPARISON
+Compared TF-IDF and embedding-based models.
+Evaluated accuracy and macro F1-score.
+CONCLUSION TF-IDF provides a classical NLP baseline for customer feedback classification. Word embeddings capture semantic relationships between words and help represent sentence meaning.
+TASK 3 COMPLETED.
